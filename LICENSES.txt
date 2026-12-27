@@ -1,0 +1,12 @@
+Xe0z Macro ใช้ซอฟต์แวร์ต่อไปนี้
+
+1) AutoHotkey v2 (อยู่ในไฟล์ EXE)
+   GNU General Public License v2  ซอร์สโค้ด: https://github.com/AutoHotkey/AutoHotkey
+   ข้อความเต็มอยู่ในไฟล์ LICENSE-GPL2.txt
+
+2) WebView2.ahk, Promise.ahk, ComVar.ahk  โดย thqby (MIT)
+   https://github.com/thqby/ahk2_lib  ข้อความเต็มอยู่ใน LICENSE-thqby.txt
+
+3) Microsoft Edge WebView2 Loader (WebView2Loader.dll)
+   Copyright (C) Microsoft Corporation. All rights reserved.
+   https://www.nuget.org/packages/Microsoft.Web.WebView2
